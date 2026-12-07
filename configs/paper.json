@@ -1,0 +1,71 @@
+{
+  "common": {
+    "seq_len": 96,
+    "batch_size": 128,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "med_window": 7,
+    "trend_freq_weight": 0.001,
+    "trend_freq_cutoff": 0.1,
+    "fm_lp_cutoff_ratio": 0.12,
+    "fm_lp_transition_ratio": 0.05,
+    "fm_lp_use_prior": true,
+    "fm_lp_power": 1.5,
+    "fm_tau_cutoff": null,
+    "huber_beta": 1.0,
+    "seed": 2021,
+    "strict_separable": true,
+    "patch_size": 16,
+    "patch_stride": 8,
+    "spatial_dim": 64,
+    "trend_d_state": 16,
+    "trend_d_conv": 4,
+    "temporal_d_state": 8,
+    "temporal_d_conv": 2,
+    "spatial_d_state": 8,
+    "spatial_d_conv": 2,
+    "projection_kernel": 3,
+    "expand": 2,
+    "patience": 3,
+    "lradj": "type1"
+  },
+  "datasets": {
+    "PSM": {
+      "enc_in": 25,
+      "d_model": 500,
+      "d_ff": 1000,
+      "e_layers": 1,
+      "train_epochs": 3,
+      "dropout": 0.1,
+      "q": 0.05,
+      "lm_0": 0.9,
+      "lm_1": 1.0,
+      "num_workers": 0
+    },
+    "MSL": {
+      "enc_in": 55,
+      "d_model": 440,
+      "d_ff": 880,
+      "e_layers": 1,
+      "train_epochs": 5,
+      "med_window": 1,
+      "dropout": 0.01,
+      "q": 0.05,
+      "lm_0": 0.93,
+      "lm_1": 1.0,
+      "num_workers": 4
+    },
+    "SWaT": {
+      "enc_in": 51,
+      "d_model": 153,
+      "d_ff": 306,
+      "e_layers": 1,
+      "train_epochs": 5,
+      "dropout": 0.1,
+      "q": 0.05,
+      "lm_0": 0.9,
+      "lm_1": 1.0,
+      "num_workers": 0
+    }
+  }
+}
